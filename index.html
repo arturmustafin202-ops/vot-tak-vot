@@ -5,28 +5,32 @@
   <title>Обучение MS Word</title>
   <style>
     :root {
-      --primary: #2b5cc5;
-      --primary-light: #4a88e0;
-      --secondary: #f0f4f8;
-      --text: #333;
-      --accent: #ff9800;
-      --border: #e0e6ec;
+      --primary: #4c1d95;          /* тёмный фиолетовый */
+      --primary-light: #7c3aed;    /* средний фиолетовый */
+      --secondary: #ede9fe;        /* светлый лавандовый */
+      --text: #2e1065;
+      --accent: #c084fc;
+      --border: #ddd0f5;
+      --btn-dark: #3b0a63;         /* тёмная кнопка */
     }
 
+    /* Весь сайт: градиент от тёмного фиолетового сверху к светлому снизу */
     body {
       font-family: 'Segoe UI', Roboto, Arial, sans-serif;
-      background-color: #f5f7fa;
+      background: linear-gradient(180deg, #2e1065 0%, #4c1d95 20%, #6d28d9 45%, #8b5cf6 65%, #c4b5fd 85%, #ede9fe 100%);
+      background-attachment: fixed;
       color: var(--text);
       margin: 0;
       line-height: 1.6;
     }
 
+    /* Шапка: тёмный фиолетовый градиент */
     header {
-      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      background: linear-gradient(135deg, #1e0836 0%, #3b0a63 45%, #6d28d9 100%);
       color: #fff;
       padding: 40px 20px;
       text-align: center;
-      box-shadow: 0 4px 12px rgba(43, 92, 197, 0.2);
+      box-shadow: 0 4px 14px rgba(46, 16, 101, 0.35);
     }
 
     header h1 {
@@ -41,30 +45,36 @@
       font-size: 1.1rem;
     }
 
+    /* Навигация: тёмно-фиолетовая полоса-градиент */
     nav {
-      background: #fff;
+      background: linear-gradient(90deg, #2e1065 0%, #4c1d95 50%, #6d28d9 100%);
       position: sticky;
       top: 0;
       z-index: 1000;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      box-shadow: 0 2px 10px rgba(46, 16, 101, 0.3);
       text-align: center;
       padding: 12px 0;
     }
 
+    /* Кнопки темнее самой полосы — хорошо видны */
     nav a {
-      color: var(--primary);
+      color: #f3e8ff;
+      background: linear-gradient(135deg, #1e0836 0%, #3b0a63 100%);
       text-decoration: none;
       margin: 0 12px;
       font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 20px;
+      padding: 8px 18px;
+      border-radius: 22px;
+      display: inline-block;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
       transition: all 0.3s ease;
     }
 
     nav a:hover, nav a:active {
-      background: var(--primary);
+      background: linear-gradient(135deg, #3b0a63 0%, #6d28d9 100%);
       color: #fff;
       transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(46, 16, 101, 0.45);
     }
 
     main {
@@ -73,15 +83,17 @@
       padding: 0 20px;
     }
 
+    /* Карточки: каждая с мягким градиентом от тёмно-лавандового к светлому */
     .card {
-      background: #fff;
+      background: linear-gradient(160deg, #f3ecff 0%, #e6d9fa 40%, #d8c6f7 75%, #ede9fe 100%);
       border-radius: 12px;
       padding: 30px;
       margin-bottom: 30px;
-      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+      box-shadow: 0 4px 18px rgba(46, 16, 101, 0.18);
       border: 1px solid var(--border);
     }
-  h2 {
+
+    h2 {
       color: var(--primary);
       border-bottom: 3px solid var(--accent);
       padding-bottom: 10px;
@@ -93,12 +105,13 @@
       margin-top: 24px;
     }
 
+    /* Таблицы тоже с градиентом */
     table {
       width: 100%;
       border-collapse: collapse;
       margin: 20px 0;
-      background: #fff;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      background: linear-gradient(135deg, #f3ecff 0%, #d8c6f7 100%);
+      box-shadow: 0 2px 10px rgba(46, 16, 101, 0.12);
       border-radius: 8px;
       overflow: hidden;
     }
@@ -110,8 +123,8 @@
     }
 
     th {
-      background: var(--secondary);
-      color: var(--primary);
+      background: linear-gradient(90deg, #4c1d95 0%, #6d28d9 100%);
+      color: #fff;
       font-weight: 600;
       text-transform: uppercase;
       font-size: 0.85rem;
@@ -122,27 +135,27 @@
     }
 
     tr:hover {
-      background: #f9fbff;
+      background: rgba(124, 58, 237, 0.12);
     }
 
     kbd {
-      background: #eef2f7;
-      border: 1px solid #dbe4ed;
+      background: linear-gradient(135deg, #ede9fe 0%, #d8c6f7 100%);
+      border: 1px solid #b79df0;
       border-radius: 6px;
       padding: 4px 8px;
       font-family: 'Consolas', monospace;
       font-size: 0.9rem;
-      color: #444;
-      box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+      color: #3b0a63;
+      box-shadow: inset 0 1px 2px rgba(46, 16, 101, 0.15);
     }
 
     .tip {
-      background: #fff8e1;
+      background: linear-gradient(90deg, #f8ecff 0%, #ecd9fb 100%);
       border-left: 5px solid var(--accent);
       padding: 16px;
       margin: 20px 0;
       border-radius: 0 8px 8px 0;
-      color: #555;
+      color: #3b0a63;
     }
 
     .tip::before {
@@ -158,21 +171,23 @@
       margin-bottom: 8px;
     }
 
+    /* Подвал: снова темнеет — замыкает градиент */
     footer {
+      background: linear-gradient(90deg, #2e1065 0%, #4c1d95 100%);
+      color: #d8c6f7;
       text-align: center;
       padding: 30px;
-      color: #777;
       font-size: 0.95rem;
     }
 
     footer a {
-      color: var(--primary);
+      color: #c084fc;
       text-decoration: underline;
     }
 
     @media (max-width: 600px) {
       header h1 { font-size: 1.6rem; }
-      nav a { display: block; margin: 8px 0; }
+      nav a { display: block; margin: 8px auto; width: fit-content; }
       .card { padding: 20px; }
     }
   </style>
